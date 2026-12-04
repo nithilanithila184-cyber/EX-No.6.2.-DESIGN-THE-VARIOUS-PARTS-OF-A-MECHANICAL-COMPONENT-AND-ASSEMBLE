@@ -46,6 +46,8 @@ If the components do not fit properly into the slots, it can be moved into the s
 
 
 ## OUTPUT:
+<img width="1492" height="1054" alt="EX 6 2" src="https://github.com/user-attachments/assets/0db6c64f-2b15-4122-863c-44bd7c3bb207" />
+
 
 
 ## RESULT:
